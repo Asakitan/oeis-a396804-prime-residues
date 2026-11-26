@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite this public proof using the versioned report below."
+title: 'Prime residue cycles for the fourth-iterate exponential generating function'
+authors:
+  - family-names: "Chain.Ren"
+version: "1.0.0"
+date-released: '2026-11-27'
+license: MIT
+url: https://github.com/Asakitan/oeis-a396804-prime-residues/releases/tag/proof-v1.0.0
+repository-code: https://github.com/Asakitan/oeis-a396804-prime-residues
+preferred-citation:
+  type: report
+  title: 'Prime residue cycles for the fourth-iterate exponential generating function'
+  authors:
+    - family-names: "Chain.Ren"
+  version: "1.0.0"
+  year: 2026
+  url: https://github.com/Asakitan/oeis-a396804-prime-residues/blob/proof-v1.0.0/PROOF.md
